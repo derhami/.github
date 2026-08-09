@@ -6,7 +6,7 @@
 #### توسعه‌دهنده وب فارسی | علاقه‌مند به ابزارسازی و متن‌باز
 
 [![Website](https://img.shields.io/badge/🌐-website-1d2ea0?style=flat-square&labelColor=09090b)](https://derhami.com)
-[![Email](https://img.shields.io/badge/📧-email-7b8fe8?style=flat-square&labelColor=09090b)](mailto:hamid@derhami.com)
+[![Email](https://img.shields.io/badge/📧-email-7b8fe8?style=flat-square&labelColor=09090b)](mailto:hi@hawid.ir)
 [![GitHub](https://img.shields.io/badge/🐙-github-E8E9ED?style=flat-square&labelColor=09090b)](https://github.com/derhami)
 
 </div>
