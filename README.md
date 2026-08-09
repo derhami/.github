@@ -74,7 +74,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/🌐-derhami.com-1d2ea0?style=for-the-badge&labelColor=09090b)](https://derhami.com)
-[![Email](https://img.shields.io/badge/📧-hamid@derhami.com-7b8fe8?style=for-the-badge&labelColor=09090b)](mailto:hamid@derhami.com)
+[![Email](https://img.shields.io/badge/📧-hamid@derhami.com-7b8fe8?style=for-the-badge&labelColor=09090b)](mailto:hi@hawid.ir)
 [![GitHub](https://img.shields.io/badge/🐙-derhami-E8E9ED?style=for-the-badge&labelColor=09090b)](https://github.com/derhami)
 
 </div>
