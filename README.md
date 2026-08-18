@@ -2,33 +2,31 @@
 
 # Hamidreza Derhami
 
-**Product Designer · UI/UX · Creative Technologist**
+**Product Designer · UI/UX Designer · Creative Technologist**
 
-Designing products, building tools, exploring ideas.
+Designing digital products, building useful tools,  
+and turning ideas into simple, thoughtful experiences.
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=derhami&show_icons=true&hide_border=true&hide_title=true&count_private=true&include_all_commits=true&theme=transparent" height="150">
+`Product Design` · `UI/UX` · `Web` · `Open Source` · `Tools`
 
 </div>
 
 ---
 
-### Selected Work
+### Selected Projects
 
-**[Ranko](https://github.com/derhami/ranko)** — SEO toolkit
-**[Persian Virastar](https://github.com/derhami/persian-virastar)** — Persian text tools
-**[Checklist](https://github.com/derhami/checklist)** — UI/UX checklist
-**[Tailwind Visualizer](https://github.com/derhami/tailwind-visualizer)** — Tailwind reference
+| | Project | What it is |
+|---|---|---|
+| 🔍 | **[Ranko](https://github.com/derhami/ranko)** | SEO toolkit with 251+ rules |
+| ✏️ | **[Persian Virastar](https://github.com/derhami/persian-virastar)** | Persian text editing & normalization |
+| 📋 | **[Checklist](https://github.com/derhami/checklist)** | UI/UX design checklist & reference |
+| 🎨 | **[Tailwind Visualizer](https://github.com/derhami/tailwind-visualizer)** | Visual reference for Tailwind CSS |
 
-<br>
+---
 
-<div align="center">
+### Currently
 
-`Design` · `Build` · `Open Source`
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=derhami&layout=compact&hide_border=true&theme=transparent">
-
-</div>
+Building **useful, focused, and well-designed tools**  
+with a particular interest in Persian-first digital experiences.
