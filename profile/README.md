@@ -30,5 +30,3 @@ and turning ideas into simple, thoughtful experiences.
 
 Building **useful, focused, and well-designed tools**  
 with a particular interest in Persian-first digital experiences.
-
-</div>
